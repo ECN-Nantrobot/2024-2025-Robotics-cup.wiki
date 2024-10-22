@@ -28,7 +28,8 @@ TODO: add timeline
 
 # 3) Team organisation
 TODO: explain team structure
-TODO: Do meeting note recap
+
+[Meeting Recap](https://github.com/ECN-Nantrobot/2024-2025-Robotics-cup/wiki/Meeting-Recap)
 
 # 4) Getting started
 TODO: explain how to install arduino ide, vscode and platform io
