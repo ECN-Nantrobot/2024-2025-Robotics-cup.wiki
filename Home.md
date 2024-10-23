@@ -36,7 +36,7 @@ TODO: explain how to install arduino ide, vscode and platform io
 TODO: explain how github for project management works
 TODO: explain how github for code management works
 
-TODO: code organization guideline
+[Code organization guidline](https://github.com/ECN-Nantrobot/2024-2025-Robotics-cup/wiki/Code-organization-guidline)
 
 # 5) The robot
 
