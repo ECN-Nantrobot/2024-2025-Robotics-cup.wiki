@@ -18,7 +18,8 @@ The goal is to have a robot that can move everywhere while being able to locate 
 - normal wheel or mecanum wheels
 
 **choice** : for the moment we will try to make a simple base with just 2 DC motors (with encoders) and try if the localization is good enough 
-maybe go to a more complex option if it works well quickly
+maybe go to a more complex option if it works well quickly actually setp motor are a solid option
+
 
 **Prototype** : we can start prototyping that next week, we need:
 - teensy 
