@@ -1,3 +1,6 @@
+# week 4 - 23/10/24
+
+
 # week 3 - 16/10/24
 Brainstorming on the robot architecture (from the mobile base to the stacking mechanism)
 For the moment all hardware option are using things we already have at the club or that are mine (Alexis). 
