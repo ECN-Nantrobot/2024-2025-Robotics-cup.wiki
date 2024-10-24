@@ -22,7 +22,7 @@ Welcome to the 2024-2025-Robotics-cup wiki!
 # 2) Project overview
 TODO: explaination of the competition
 
-TODO: add rule recap
+TODO: add rule recap https://docs.google.com/document/d/1ncwQ33kUhZl4DV4e6ZbCYwIIk5IAmmOhwpTz3U8MXsA/edit?tab=t.0#heading=h.f754e6sty34e
 
 TODO: add timeline
 
