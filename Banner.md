@@ -16,6 +16,6 @@
 ![image](https://github.com/user-attachments/assets/62f46366-5e16-4063-b568-aeeeae2b8213)
 - Interference with both top bearing
 - Integration of a limit sensor to detect when the banner is in position (place to be defined)
-- 
+- change the wall shape to allow banner deployment in a arc of circle
 
 
