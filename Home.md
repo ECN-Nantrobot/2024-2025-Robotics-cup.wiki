@@ -39,6 +39,7 @@ TODO: explain how github for code management works
 [Code organization guidline](https://github.com/ECN-Nantrobot/2024-2025-Robotics-cup/wiki/Code-organization-guidline)
 
 # 5) The robot
+[Main robot electronics](https://github.com/ECN-Nantrobot/2024-2025-Robotics-cup/wiki/Electronics)
 
 # 6) The SIMA (Small independent actuator)
 
