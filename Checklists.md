@@ -3,8 +3,8 @@
   
 Operator : emergency stop removed  
 Verification of the communication and the ESP32 : screen display "com valid"   
-Operator : click on test  
-Screen display : "starter ?"  
+Operator : click on test
+Screen display : "starter ?"
 Operator :  starter initialization  
 Screen display : "starter initialized"  
 Operator : click on test  
